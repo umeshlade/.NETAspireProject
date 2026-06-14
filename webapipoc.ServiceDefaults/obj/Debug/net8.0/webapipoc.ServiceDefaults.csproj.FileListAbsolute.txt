@@ -1,0 +1,12 @@
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\bin\Debug\net8.0\webapipoc.ServiceDefaults.deps.json
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\bin\Debug\net8.0\webapipoc.ServiceDefaults.dll
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\bin\Debug\net8.0\webapipoc.ServiceDefaults.pdb
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.AssemblyInfo.cs
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.dll
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\refint\webapipoc.ServiceDefaults.dll
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\webapipoc.ServiceDefaults.pdb
+C:\Users\Anjumesh\source\repos\webapipoc\webapipoc.ServiceDefaults\obj\Debug\net8.0\ref\webapipoc.ServiceDefaults.dll
